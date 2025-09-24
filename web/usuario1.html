@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listagem de Equipamentos</title>
+  <link rel="stylesheet" href="usuario1.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <img src="techman copy.png" alt="Logo Techman">
+    </div>
+    <ul class="menu">
+     
+      <li><button id="logout" title="Sair">⏻</button></li>
+    </ul>
+  </nav>
+
+  
+  <main id="equipamentosContainer" class="lista-equipamentos"></main>
+
+<div id="modalComentarios" class="modal" aria-hidden="true">
+  <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-btn" id="closeModal" title="Fechar">X</button>
+    <h3 id="modalTitle">Comentários</h3>
+    <div id="comentariosLista"></div>
+    <button class="add-comment-btn" id="btnAdicionarComentario">Adicionar comentário</button>
+  </div>
+</div>
+
+
+<div id="modalAddComentario" class="modal" style="display:none;" aria-hidden="true">
+  <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalAddTitle">
+    <button class="close-btn" id="closeAddModal" title="Fechar">X</button>
+    <h3 id="modalAddTitle">Adicionar Comentário</h3>
+    <form id="formAddComentario">
+     
+<input type="text" id="cargoComentario" name="cargoComentario" required>
+      <label for="nomeComentario">Nome:</label>
+      <input type="text" id="nomeComentario" name="nomeComentario" required>
+      <label for="textoComentario">Comentário:</label>
+      <textarea id="textoComentario" name="textoComentario" rows="4" required></textarea>
+      <div class="modal-actions">
+        <button type="button" id="cancelarAddComentario">Cancelar</button>
+        <button type="submit" id="salvarAddComentario">Salvar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  <script src="usuario1.js"></script>
+</body>
+</html>

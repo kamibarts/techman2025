@@ -1,0 +1,93 @@
+/* style.css para tela de login TechMan */
+
+body {
+  background: linear-gradient(135deg, #eeedeb 0%, #cce2e2 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.container {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(68, 186, 188, 0.15);
+  padding: 40px 32px 32px 32px;
+  max-width: 350px;
+  width: 100%;
+  text-align: center;
+}
+
+
+.logo img {
+  display: block;
+  margin: 0 auto 24px auto;
+}
+
+
+.login-box {
+  margin-top: 10px;
+}
+
+
+.password-display {
+  height: 40px;
+  width: 100%;
+  background: #cce2e2;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 1.5rem;
+  letter-spacing: 8px;
+  text-align: center;
+  line-height: 40px;
+  color: #35797d;
+  border: 1px solid #b3b3b3;
+  box-sizing: border-box;
+}
+
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+
+.keypad button {
+  background: #44babc;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  padding: 14px 0;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  box-shadow: 0 2px 8px rgba(68, 186, 188, 0.08);
+}
+
+
+.keypad button:hover {
+  background: #35797d;
+  transform: scale(1.08);
+}
+
+
+.keypad button:active {
+  background: #b3b3b3;
+  color: #000000;
+}
+
+
+@media (max-width: 500px) {
+  .container {
+    padding: 20px 8px;
+    max-width: 95vw;
+  }
+  .password-display {
+    font-size: 1.1rem;
+    letter-spacing: 4px;
+  }
+}
